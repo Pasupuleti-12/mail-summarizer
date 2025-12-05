@@ -1,0 +1,79 @@
+[2025-12-05 16:33:56] Scanning directory: examples\incoming_emails
+[2025-12-05 16:33:56] Found 2 email file(s)
+[2025-12-05 16:33:56] Output directory: summaries
+[2025-12-05 16:33:56] Using Fallback summarizer
+[2025-12-05 16:33:56] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 16:33:56] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: fallback | Output: summaries\test_email.json
+[2025-12-05 16:33:56] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 16:33:56] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: fallback | Output: summaries\test_html_email.json
+[2025-12-05 16:33:56] Processing complete: 2 successful, 0 failed
+[2025-12-05 18:11:43] Scanning directory: examples\incoming_emails
+[2025-12-05 18:11:43] Found 2 email file(s)
+[2025-12-05 18:11:43] Output directory: summaries
+[2025-12-05 18:11:43] Using Fallback summarizer
+[2025-12-05 18:11:43] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 18:11:43] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: fallback | Output: summaries\test_email.json
+[2025-12-05 18:11:43] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 18:11:43] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: fallback | Output: summaries\test_html_email.json
+[2025-12-05 18:11:43] Processing complete: 2 successful, 0 failed
+[2025-12-05 18:13:27] Scanning directory: examples\incoming_emails
+[2025-12-05 18:13:27] Found 3 email file(s)
+[2025-12-05 18:13:27] Output directory: summaries
+[2025-12-05 18:13:27] Using Fallback summarizer
+[2025-12-05 18:13:27] Processing: examples\incoming_emails\malformed.eml
+[2025-12-05 18:13:27] ERROR: malformed.eml | Failed to parse: Email file does not contain valid email headers
+[2025-12-05 18:13:27] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 18:13:27] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: fallback | Output: summaries\test_email.json
+[2025-12-05 18:13:27] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 18:13:27] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: fallback | Output: summaries\test_html_email.json
+[2025-12-05 18:13:27] Processing complete: 2 successful, 1 failed
+[2025-12-05 18:23:42] Scanning directory: examples\incoming_emails
+[2025-12-05 18:23:42] Found 3 email file(s)
+[2025-12-05 18:23:42] Output directory: summaries
+[2025-12-05 18:23:42] Using Fallback summarizer
+[2025-12-05 18:23:42] Processing: examples\incoming_emails\malformed.eml
+[2025-12-05 18:23:42] ERROR: malformed.eml | Failed to parse: Email file does not contain valid email headers
+[2025-12-05 18:23:42] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 18:23:42] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: fallback | Output: summaries\test_email.json
+[2025-12-05 18:23:42] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 18:23:42] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: fallback | Output: summaries\test_html_email.json
+[2025-12-05 18:23:42] Processing complete: 2 successful, 1 failed
+[2025-12-05 21:12:14] Scanning directory: examples\incoming_emails
+[2025-12-05 21:12:14] Found 4 email file(s)
+[2025-12-05 21:12:14] Output directory: summaries
+[2025-12-05 21:12:14] Using Fallback summarizer
+[2025-12-05 21:12:14] Processing: examples\incoming_emails\malformed.eml
+[2025-12-05 21:12:14] ERROR: malformed.eml | Failed to parse: Email file does not contain valid email headers
+[2025-12-05 21:12:14] Processing: examples\incoming_emails\sample.eml
+[2025-12-05 21:12:14] PROCESSED: sample.eml | Subject: "Q4 Planning Meeting - Action Items" | Provider: fallback | Output: summaries\sample.json
+[2025-12-05 21:12:14] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 21:12:14] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: fallback | Output: summaries\test_email.json
+[2025-12-05 21:12:14] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 21:12:14] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: fallback | Output: summaries\test_html_email.json
+[2025-12-05 21:12:14] Processing complete: 3 successful, 1 failed
+[2025-12-05 21:44:19] Scanning directory: examples\incoming_emails
+[2025-12-05 21:44:19] Found 4 email file(s)
+[2025-12-05 21:44:19] Output directory: summaries
+[2025-12-05 21:44:23] Using OpenAI summarizer
+[2025-12-05 21:44:23] Processing: examples\incoming_emails\malformed.eml
+[2025-12-05 21:44:23] ERROR: malformed.eml | Failed to parse: Email file does not contain valid email headers
+[2025-12-05 21:44:23] Processing: examples\incoming_emails\sample.eml
+[2025-12-05 21:44:27] PROCESSED: sample.eml | Subject: "Q4 Planning Meeting - Action Items" | Provider: openai | Output: summaries\sample.json
+[2025-12-05 21:44:27] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 21:44:29] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: openai | Output: summaries\test_email.json
+[2025-12-05 21:44:29] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 21:44:30] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: openai | Output: summaries\test_html_email.json
+[2025-12-05 21:44:30] Processing complete: 3 successful, 1 failed
+[2025-12-05 21:49:43] Scanning directory: examples\incoming_emails
+[2025-12-05 21:49:43] Found 4 email file(s)
+[2025-12-05 21:49:43] Output directory: summaries
+[2025-12-05 21:49:43] Using Fallback summarizer
+[2025-12-05 21:49:43] Processing: examples\incoming_emails\malformed.eml
+[2025-12-05 21:49:43] ERROR: malformed.eml | Failed to parse: Email file does not contain valid email headers
+[2025-12-05 21:49:43] Processing: examples\incoming_emails\sample.eml
+[2025-12-05 21:49:43] PROCESSED: sample.eml | Subject: "Q4 Planning Meeting - Action Items" | Provider: fallback | Output: summaries\sample.json
+[2025-12-05 21:49:43] Processing: examples\incoming_emails\test_email.eml
+[2025-12-05 21:49:43] PROCESSED: test_email.eml | Subject: "Test Email for Parser" | Provider: fallback | Output: summaries\test_email.json
+[2025-12-05 21:49:43] Processing: examples\incoming_emails\test_html_email.eml
+[2025-12-05 21:49:43] PROCESSED: test_html_email.eml | Subject: "HTML Email Test" | Provider: fallback | Output: summaries\test_html_email.json
+[2025-12-05 21:49:43] Processing complete: 3 successful, 1 failed

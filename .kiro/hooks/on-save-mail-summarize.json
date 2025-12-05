@@ -1,0 +1,9 @@
+{
+  "name": "Mail Summarizer on Save",
+  "trigger": "onSave",
+  "filePattern": "examples/incoming_emails/**/*.eml",
+  "action": {
+    "type": "command",
+    "command": "python src/mail_summarizer.py -i examples/incoming_emails -o summaries --write-kiro"
+  }
+}

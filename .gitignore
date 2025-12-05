@@ -1,0 +1,13 @@
+# Environment variables
+.env
+.venv/
+
+# Generated summaries
+summaries/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
